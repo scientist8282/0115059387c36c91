@@ -1,0 +1,396 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.71,0:00:04.29,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.38,0:00:05.50,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.59,0:00:06.77,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:06.87,0:00:08.28,Default,,0,0,0,,'CAUSE LION'S MY LAST NAME
+Dialogue: 0,0:00:08.38,0:00:09.63,Default,,0,0,0,,MY GYM PARTNER'S
+Dialogue: 0,0:00:09.72,0:00:10.36,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:10.45,0:00:11.12,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:11.22,0:00:12.21,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:12.31,0:00:12.95,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:13.04,0:00:13.78,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:13.87,0:00:14.61,Default,,0,0,0,,&gt;&gt; ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.71,0:00:15.22,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.31,0:00:15.79,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:15.89,0:00:16.53,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:16.62,0:00:17.36,Default,,0,0,0,,&gt;&gt; ADAM!
+Dialogue: 0,0:00:17.46,0:00:18.45,Default,,0,0,0,,&gt;&gt; WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.54,0:00:19.53,Default,,0,0,0,,&gt;&gt; OH. THAT'S OK, THEN.
+Dialogue: 0,0:00:19.63,0:00:20.46,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:20.56,0:00:21.20,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:21.29,0:00:22.03,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:22.12,0:00:23.14,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:23.24,0:00:23.88,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:23.98,0:00:24.65,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:24.74,0:00:25.89,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:25.99,0:00:26.63,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:26.73,0:00:27.47,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:27.56,0:00:28.65,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:28.74,0:00:30.18,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:33.85,0:00:35.19,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:35.29,0:00:36.63,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:36.73,0:00:38.39,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:00:38.49,0:00:40.31,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:00:40.41,0:00:41.79,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:00:41.88,0:00:43.10,Default,,0,0,0,,&gt;&gt; ALL RIGHT, CLASS.
+Dialogue: 0,0:00:43.19,0:00:47.35,Default,,0,0,0,,CAN ANYONE TELL ME WHAT THIS IS?
+Dialogue: 0,0:00:47.44,0:00:48.11,Default,,0,0,0,,&gt;&gt; AN EGG?
+Dialogue: 0,0:00:48.21,0:00:49.20,Default,,0,0,0,,&gt;&gt; LUNCH?
+Dialogue: 0,0:00:49.30,0:00:50.13,Default,,0,0,0,,&gt;&gt; A CONSTANT REMINDER OF WHY
+Dialogue: 0,0:00:50.22,0:00:51.24,Default,,0,0,0,,TO STAY IN SCHOOL?
+Dialogue: 0,0:00:51.34,0:00:52.88,Default,,0,0,0,,&gt;&gt; ACTUALLY, WHAT I HOLD IN MY
+Dialogue: 0,0:00:52.97,0:00:56.07,Default,,0,0,0,,HAND HERE IS RESPONSIBILITY.
+Dialogue: 0,0:00:56.17,0:00:57.55,Default,,0,0,0,,&gt;&gt; ARE YOU SURE IT'S NOT AN EGG?
+Dialogue: 0,0:00:57.64,0:00:58.86,Default,,0,0,0,,BECAUSE IT LOOKS LIKE AN EGG.
+Dialogue: 0,0:00:58.95,0:01:00.52,Default,,0,0,0,,&gt;&gt; YES, MR. SPIDERMONKEY,
+Dialogue: 0,0:01:00.61,0:01:02.27,Default,,0,0,0,,IT'S AN EGG.
+Dialogue: 0,0:01:02.37,0:01:03.59,Default,,0,0,0,,AND FOR THE NEXT WEEK, YOU'LL
+Dialogue: 0,0:01:03.68,0:01:05.38,Default,,0,0,0,,EACH BE RESPONSIBLE FOR
+Dialogue: 0,0:01:05.47,0:01:07.23,Default,,0,0,0,,SAFEGUARDING ONE OF THESE.
+Dialogue: 0,0:01:07.33,0:01:08.96,Default,,0,0,0,,YOUR GOAL IS TO CARE FOR THEM
+Dialogue: 0,0:01:09.05,0:01:10.39,Default,,0,0,0,,AND NEVER LET THEM OUT OF YOUR
+Dialogue: 0,0:01:10.49,0:01:11.48,Default,,0,0,0,,SIGHT.
+Dialogue: 0,0:01:11.58,0:01:14.36,Default,,0,0,0,,ANY QUESTIONS?
+Dialogue: 0,0:01:14.45,0:01:15.70,Default,,0,0,0,,NO, LACY, YOU MAY NOT EAT THE
+Dialogue: 0,0:01:15.80,0:01:18.26,Default,,0,0,0,,EGGS.
+Dialogue: 0,0:01:18.35,0:01:20.01,Default,,0,0,0,,&gt;&gt; OH! I'VE SEEN THIS ASSIGNMENT
+Dialogue: 0,0:01:20.11,0:01:21.96,Default,,0,0,0,,BEFORE ON TV, ONLY THEY USED A
+Dialogue: 0,0:01:22.06,0:01:23.53,Default,,0,0,0,,FLOUR SACK.
+Dialogue: 0,0:01:23.63,0:01:25.01,Default,,0,0,0,,&gt;&gt; YOU HUMANS ARE LOCO.
+Dialogue: 0,0:01:25.10,0:01:27.66,Default,,0,0,0,,WHO GIVES BIRTH TO A FLOUR SACK?
+Dialogue: 0,0:01:27.75,0:01:28.52,Default,,0,0,0,,&gt;&gt; I HAVE DIVIDED YOU INTO
+Dialogue: 0,0:01:28.62,0:01:29.84,Default,,0,0,0,,TEAMS OF TWO.
+Dialogue: 0,0:01:29.93,0:01:31.79,Default,,0,0,0,,EACH COUPLE WILL CARE FOR ONE
+Dialogue: 0,0:01:31.88,0:01:32.39,Default,,0,0,0,,EGG.
+Dialogue: 0,0:01:32.48,0:01:33.50,Default,,0,0,0,,SO LET'S SEE.
+Dialogue: 0,0:01:33.60,0:01:35.58,Default,,0,0,0,,LUPE, YOU'RE WITH SLIPS.
+Dialogue: 0,0:01:35.68,0:01:37.34,Default,,0,0,0,,&gt;&gt; RIGHT ON, MAMA!
+Dialogue: 0,0:01:37.44,0:01:39.46,Default,,0,0,0,,&gt;&gt; WATCH IT, YO.
+Dialogue: 0,0:01:39.55,0:01:42.33,Default,,0,0,0,,&gt;&gt; WINDSOR, YOU'RE WITH INGRID.
+Dialogue: 0,0:01:42.43,0:01:43.81,Default,,0,0,0,,&gt;&gt; HEE HEE HEE HEE.
+Dialogue: 0,0:01:43.90,0:01:45.75,Default,,0,0,0,,&gt;&gt; LACY, YOU'RE WITH HENRY.
+Dialogue: 0,0:01:45.85,0:01:47.13,Default,,0,0,0,,SHELLEY IS WITH BULL.
+Dialogue: 0,0:01:47.22,0:01:49.08,Default,,0,0,0,,AND LAST BUT NOT LEAST, ADAM.
+Dialogue: 0,0:01:49.17,0:01:51.47,Default,,0,0,0,,BY DEFAULT, YOU ARE WITH JAKE.
+Dialogue: 0,0:01:51.57,0:01:53.42,Default,,0,0,0,,&gt;&gt; YOU'VE GOT TO BE KIDDING!
+Dialogue: 0,0:01:53.52,0:01:54.74,Default,,0,0,0,,&gt;&gt; DIBS ON MOM!
+Dialogue: 0,0:01:54.83,0:01:56.81,Default,,0,0,0,,[RINGS]
+Dialogue: 0,0:01:56.91,0:01:57.90,Default,,0,0,0,,&gt;&gt; ALL RIGHT, CLASS.
+Dialogue: 0,0:01:57.99,0:01:59.33,Default,,0,0,0,,MAKE SURE YOU PICK UP YOUR EGG
+Dialogue: 0,0:01:59.43,0:02:01.73,Default,,0,0,0,,ON YOUR WAY OUT.
+Dialogue: 0,0:02:06.63,0:02:07.65,Default,,0,0,0,,&gt;&gt; OH, GREAT.
+Dialogue: 0,0:02:07.74,0:02:08.92,Default,,0,0,0,,I GUESS THIS MEANS ONCE AGAIN
+Dialogue: 0,0:02:09.02,0:02:11.13,Default,,0,0,0,,I'LL BE STUCK WITH ALL THE WORK.
+Dialogue: 0,0:02:11.23,0:02:12.10,Default,,0,0,0,,&gt;&gt; OH, SURE.
+Dialogue: 0,0:02:12.19,0:02:13.15,Default,,0,0,0,,PREJUDGE ME.
+Dialogue: 0,0:02:13.24,0:02:14.46,Default,,0,0,0,,JUST BECAUSE I'M NOT WHAT YOU'D
+Dialogue: 0,0:02:14.55,0:02:16.31,Default,,0,0,0,,CALL "RESPONSIBLE" OR
+Dialogue: 0,0:02:16.41,0:02:18.58,Default,,0,0,0,,"ACCOUNTABLE" OR "DEPENDABLE"
+Dialogue: 0,0:02:18.68,0:02:21.24,Default,,0,0,0,,OR "RELIABLE" OR "DEDICATED" OR
+Dialogue: 0,0:02:21.33,0:02:23.66,Default,,0,0,0,,"PUNCTUAL" OR "MATURE" OR
+Dialogue: 0,0:02:23.76,0:02:27.25,Default,,0,0,0,,"SOPHISTICATED" OR "GOOD AT
+Dialogue: 0,0:02:27.34,0:02:29.64,Default,,0,0,0,,STUFF" OR--WHAT WAS I TALKING
+Dialogue: 0,0:02:29.74,0:02:31.05,Default,,0,0,0,,ABOUT AGAIN?
+Dialogue: 0,0:02:31.15,0:02:31.82,Default,,0,0,0,,OH, WELL.
+Dialogue: 0,0:02:31.91,0:02:33.51,Default,,0,0,0,,SEE YOU AT LUNCH.
+Dialogue: 0,0:02:33.61,0:02:35.02,Default,,0,0,0,,&gt;&gt; UH, JAKE.
+Dialogue: 0,0:02:35.11,0:02:36.74,Default,,0,0,0,,WHAT DID YOU DO WITH THE EGG?
+Dialogue: 0,0:02:36.84,0:02:38.92,Default,,0,0,0,,&gt;&gt; HOW AM I SUPPOSED TO KNOW?
+Dialogue: 0,0:02:39.01,0:02:40.23,Default,,0,0,0,,YOU SEE, ADAM, I'M NOT WHAT
+Dialogue: 0,0:02:40.32,0:02:42.72,Default,,0,0,0,,YOU'D CALL "RESPONSIBLE" OR
+Dialogue: 0,0:02:42.81,0:02:45.40,Default,,0,0,0,,"ACCOUNTABLE" OR--
+Dialogue: 0,0:02:49.56,0:02:50.49,Default,,0,0,0,,&gt;&gt; I JUST DON'T WANT TO FAIL
+Dialogue: 0,0:02:50.58,0:02:52.02,Default,,0,0,0,,THIS ASSIGNMENT, JAKE.
+Dialogue: 0,0:02:52.12,0:02:56.44,Default,,0,0,0,,AND IF WE WANT TO PASS, WELL--
+Dialogue: 0,0:02:59.69,0:03:03.02,Default,,0,0,0,,SLIPS, WHAT ARE YOU DOING?
+Dialogue: 0,0:03:03.11,0:03:04.17,Default,,0,0,0,,&gt;&gt; OH, HEY, ADAM.
+Dialogue: 0,0:03:04.26,0:03:05.57,Default,,0,0,0,,JUST KEEPING THIS LITTLE BUNDLE
+Dialogue: 0,0:03:05.67,0:03:07.21,Default,,0,0,0,,OF JOY WARM, MAN.
+Dialogue: 0,0:03:07.30,0:03:08.23,Default,,0,0,0,,YOU GOT TO IMPROVISE WHEN YOU
+Dialogue: 0,0:03:08.32,0:03:09.54,Default,,0,0,0,,DON'T GOT THAT NATURAL DESERT
+Dialogue: 0,0:03:09.63,0:03:11.13,Default,,0,0,0,,SUN, DUDE.
+Dialogue: 0,0:03:11.23,0:03:13.72,Default,,0,0,0,,&gt;&gt; OH, I GUESS THAT MAKES SENSE.
+Dialogue: 0,0:03:13.82,0:03:15.55,Default,,0,0,0,,&gt;&gt; OH, YEAH, LET HER BREATHE.
+Dialogue: 0,0:03:15.64,0:03:16.73,Default,,0,0,0,,WE DON'T WANT ZAHARA TO COME
+Dialogue: 0,0:03:16.83,0:03:18.65,Default,,0,0,0,,OUT ALL HARD BOILED.
+Dialogue: 0,0:03:18.75,0:03:20.19,Default,,0,0,0,,&gt;&gt; ZAHARA?
+Dialogue: 0,0:03:20.28,0:03:21.62,Default,,0,0,0,,&gt;&gt; WELL, EXCUSE ME FOR TRYING
+Dialogue: 0,0:03:21.72,0:03:23.29,Default,,0,0,0,,TO KEEP HER WARM!
+Dialogue: 0,0:03:23.38,0:03:25.14,Default,,0,0,0,,YOU GOT ANY BETTER IDEAS?
+Dialogue: 0,0:03:25.24,0:03:27.86,Default,,0,0,0,,&gt;&gt; HOW ABOUT A NEST, YO?
+Dialogue: 0,0:03:27.95,0:03:29.07,Default,,0,0,0,,&gt;&gt; OH, YEAH, A BUNCH OF TWIGS
+Dialogue: 0,0:03:29.17,0:03:29.84,Default,,0,0,0,,AND LEAVES.
+Dialogue: 0,0:03:29.93,0:03:32.33,Default,,0,0,0,,THAT SHOULD KEEP HER REAL WARM.
+Dialogue: 0,0:03:32.43,0:03:34.06,Default,,0,0,0,,WHAT ARE YOU, A WIZARD?
+Dialogue: 0,0:03:34.15,0:03:35.69,Default,,0,0,0,,A GENIUS?
+Dialogue: 0,0:03:35.78,0:03:38.51,Default,,0,0,0,,&gt;&gt; LOVERS' QUARREL.
+Dialogue: 0,0:03:50.39,0:03:51.32,Default,,0,0,0,,&gt;&gt; ALL RIGHT.
+Dialogue: 0,0:03:51.42,0:03:52.70,Default,,0,0,0,,WHAT ARE YOU GUYS DOING?
+Dialogue: 0,0:03:52.79,0:03:53.59,Default,,0,0,0,,&gt;&gt; A YOUNG GORILLA
+Dialogue: 0,0:03:53.69,0:03:55.03,Default,,0,0,0,,INSTINCTIVELY GRABS ONTO HIS
+Dialogue: 0,0:03:55.13,0:03:56.57,Default,,0,0,0,,MOTHER'S BACK AND STAYS THERE
+Dialogue: 0,0:03:56.66,0:03:58.16,Default,,0,0,0,,FOR THE FIRST 18 WEEKS,
+Dialogue: 0,0:03:58.26,0:03:59.79,Default,,0,0,0,,ALLOWING SAID MOTHER TO KEEP
+Dialogue: 0,0:03:59.89,0:04:01.36,Default,,0,0,0,,HER HANDS FREE.
+Dialogue: 0,0:04:01.45,0:04:02.38,Default,,0,0,0,,UNFORTUNATELY, WE'RE HAVING
+Dialogue: 0,0:04:02.48,0:04:03.66,Default,,0,0,0,,DIFFICULTY GETTING WINDSOR JR.
+Dialogue: 0,0:04:03.76,0:04:05.49,Default,,0,0,0,,HERE TO STAY ON.
+Dialogue: 0,0:04:05.58,0:04:06.48,Default,,0,0,0,,&gt;&gt; WHY DON'T WE JUST PUT HIM IN
+Dialogue: 0,0:04:06.57,0:04:08.01,Default,,0,0,0,,MY BACKPACK?
+Dialogue: 0,0:04:08.10,0:04:10.24,Default,,0,0,0,,&gt;&gt; DON'T EVEN JOKE ABOUT THAT.
+Dialogue: 0,0:04:10.34,0:04:11.65,Default,,0,0,0,,MY CHILD WILL NOT BE SOME
+Dialogue: 0,0:04:11.75,0:04:13.54,Default,,0,0,0,,MARSUPIAL WANNABE.
+Dialogue: 0,0:04:13.64,0:04:15.14,Default,,0,0,0,,JUNIOR WILL LEARN TO STAY ON
+Dialogue: 0,0:04:15.23,0:04:17.79,Default,,0,0,0,,YOUR BACK, AND THAT'S FINAL.
+Dialogue: 0,0:04:17.89,0:04:19.23,Default,,0,0,0,,OH, NO.
+Dialogue: 0,0:04:19.33,0:04:20.67,Default,,0,0,0,,I'VE BECOME MY FATHER!
+Dialogue: 0,0:04:20.76,0:04:22.07,Default,,0,0,0,,&gt;&gt; MAN, EVERYONE'S TAKING THIS
+Dialogue: 0,0:04:22.17,0:04:24.63,Default,,0,0,0,,EGG ASSIGNMENT SO SERIOUSLY.
+Dialogue: 0,0:04:24.73,0:04:25.66,Default,,0,0,0,,&gt;&gt; SPEAKING OF WHICH, WHERE'S
+Dialogue: 0,0:04:25.75,0:04:27.61,Default,,0,0,0,,YOUR EGG, ADAM?
+Dialogue: 0,0:04:27.70,0:04:30.03,Default,,0,0,0,,&gt;&gt; OH. JAKE'S TAKING CARE OF IT.
+Dialogue: 0,0:04:30.13,0:04:30.74,Default,,0,0,0,,&gt;&gt; AH!
+Dialogue: 0,0:04:30.83,0:04:31.41,Default,,0,0,0,,YOU LEFT JAKE ALONE WITH YOUR
+Dialogue: 0,0:04:31.50,0:04:32.81,Default,,0,0,0,,EGG?
+Dialogue: 0,0:04:32.91,0:04:33.71,Default,,0,0,0,,&gt;&gt; I KNOW.
+Dialogue: 0,0:04:33.81,0:04:34.51,Default,,0,0,0,,BUT I THINK IT'LL BE GOOD FOR
+Dialogue: 0,0:04:34.61,0:04:35.60,Default,,0,0,0,,HIM.
+Dialogue: 0,0:04:35.69,0:04:36.84,Default,,0,0,0,,IN FACT, I THINK HE'LL
+Dialogue: 0,0:04:36.94,0:04:37.74,Default,,0,0,0,,EVENTUALLY ENJOY THIS
+Dialogue: 0,0:04:37.83,0:04:39.11,Default,,0,0,0,,ASSIGNMENT.
+Dialogue: 0,0:04:39.21,0:04:39.95,Default,,0,0,0,,&gt;&gt; WELL, YOU BETTER STOP HIM
+Dialogue: 0,0:04:40.04,0:04:40.90,Default,,0,0,0,,BEFORE HE REALLY ENJOYS YOUR
+Dialogue: 0,0:04:41.00,0:04:45.51,Default,,0,0,0,,ASSIGNMENT.
+Dialogue: 0,0:04:45.60,0:04:49.53,Default,,0,0,0,,&gt;&gt; JAKE! NO!
+Dialogue: 0,0:04:49.63,0:04:50.91,Default,,0,0,0,,WHAT ARE YOU DOING?
+Dialogue: 0,0:04:51.01,0:04:51.71,Default,,0,0,0,,&gt;&gt; WHAT?
+Dialogue: 0,0:04:51.81,0:04:53.70,Default,,0,0,0,,&gt;&gt; THIS IS OUR SCHOOL PROJECT.
+Dialogue: 0,0:04:53.79,0:04:54.69,Default,,0,0,0,,WE'RE SUPPOSED TO BE PROTECTING
+Dialogue: 0,0:04:54.78,0:04:56.70,Default,,0,0,0,,IT, NOT EATING IT!
+Dialogue: 0,0:04:56.79,0:04:58.07,Default,,0,0,0,,&gt;&gt; OH, YEAH.
+Dialogue: 0,0:04:58.17,0:04:59.32,Default,,0,0,0,,I KNEW IT LOOKED FAMILIAR.
+Dialogue: 0,0:04:59.41,0:05:01.23,Default,,0,0,0,,&gt;&gt; JAKE, I KNOW THIS IS TOUGH,
+Dialogue: 0,0:05:01.33,0:05:02.42,Default,,0,0,0,,BUT MAYBE IF YOU REALLY
+Dialogue: 0,0:05:02.51,0:05:04.11,Default,,0,0,0,,CONCENTRATE, YOU COULD LEARN A
+Dialogue: 0,0:05:04.21,0:05:06.42,Default,,0,0,0,,LITTLE ABOUT RESPONSIBILITY.
+Dialogue: 0,0:05:06.51,0:05:09.10,Default,,0,0,0,,&gt;&gt; OH, ADAM, ADAM, ADAM.
+Dialogue: 0,0:05:09.20,0:05:10.00,Default,,0,0,0,,I DON'T KNOW IF I'VE TOLD YOU
+Dialogue: 0,0:05:10.09,0:05:11.21,Default,,0,0,0,,THIS BEFORE, BUT I'M NOT
+Dialogue: 0,0:05:11.31,0:05:13.10,Default,,0,0,0,,EXACTLY WHAT YOU'D CALL
+Dialogue: 0,0:05:13.19,0:05:15.59,Default,,0,0,0,,"RESPONSIBLE" OR "ACCOUNTABLE"
+Dialogue: 0,0:05:15.69,0:05:19.46,Default,,0,0,0,,OR "DEPENDABLE" OR "RELIABLE"
+Dialogue: 0,0:05:19.55,0:05:22.43,Default,,0,0,0,,OR "DEDICATED" OR--
+Dialogue: 0,0:05:22.53,0:05:23.62,Default,,0,0,0,,&gt;&gt; JAKE!
+Dialogue: 0,0:05:23.71,0:05:24.29,Default,,0,0,0,,&gt;&gt; HOLD ON, HOLD ON.
+Dialogue: 0,0:05:24.38,0:05:25.02,Default,,0,0,0,,I'M THINKING.
+Dialogue: 0,0:05:25.12,0:05:27.33,Default,,0,0,0,,&gt;&gt; NO, JAKE. LOOK!
+Dialogue: 0,0:05:27.42,0:05:27.93,Default,,0,0,0,,&gt;&gt; NOW YOU MADE ME LOSE MY
+Dialogue: 0,0:05:28.02,0:05:28.98,Default,,0,0,0,,TRAIN OF THOUGHT.
+Dialogue: 0,0:05:29.08,0:05:29.98,Default,,0,0,0,,NICE GOING, ADAM.
+Dialogue: 0,0:05:30.07,0:05:32.50,Default,,0,0,0,,WHAT'S SO IMPORTANT?
+Dialogue: 0,0:05:32.60,0:05:33.78,Default,,0,0,0,,[CHIRPS]
+Dialogue: 0,0:05:33.87,0:05:35.31,Default,,0,0,0,,&gt;&gt; IT WAS A REAL BIRD'S EGG?
+Dialogue: 0,0:05:35.41,0:05:36.02,Default,,0,0,0,,[JAKE SCREECHES]
+Dialogue: 0,0:05:36.11,0:05:36.65,Default,,0,0,0,,OH MY GOSH, OH MY GOSH,
+Dialogue: 0,0:05:36.75,0:05:37.39,Default,,0,0,0,,OH, MY GOSH.
+Dialogue: 0,0:05:37.49,0:05:38.00,Default,,0,0,0,,OH, MY GOSH!
+Dialogue: 0,0:05:38.09,0:05:39.34,Default,,0,0,0,,THERE IS SO MUCH TO DO!
+Dialogue: 0,0:05:39.44,0:05:40.56,Default,,0,0,0,,WE HAVEN'T PAINTED THE NURSERY
+Dialogue: 0,0:05:40.65,0:05:41.45,Default,,0,0,0,,OR STARTED A COLLEGE FUND
+Dialogue: 0,0:05:41.55,0:05:43.31,Default,,0,0,0,,OR BABY-PROOFED THE OUTLETS.
+Dialogue: 0,0:05:43.40,0:05:44.23,Default,,0,0,0,,WE DON'T WANT YOUR LITTLE BEAK
+Dialogue: 0,0:05:44.33,0:05:45.32,Default,,0,0,0,,TO GET A LITTLE BOO-BOO,
+Dialogue: 0,0:05:45.42,0:05:46.48,Default,,0,0,0,,NOW, DO WE?
+Dialogue: 0,0:05:46.57,0:05:48.01,Default,,0,0,0,,&gt;&gt; "LITTLE BOO-BOO"?
+Dialogue: 0,0:05:48.10,0:05:49.67,Default,,0,0,0,,UH, WHAT HAPPENED TO NOT BEING
+Dialogue: 0,0:05:49.76,0:05:52.64,Default,,0,0,0,,"RESPONSIBLE" OR "DEPENDABLE"?
+Dialogue: 0,0:05:52.74,0:05:53.92,Default,,0,0,0,,&gt;&gt; WELL, THEN, YOU'LL JUST HAVE
+Dialogue: 0,0:05:54.01,0:05:55.55,Default,,0,0,0,,TO START BEING RESPONSIBLE.
+Dialogue: 0,0:05:55.64,0:05:57.02,Default,,0,0,0,,UNTIL THEN, THIS LITTLE PUMPKIN
+Dialogue: 0,0:05:57.12,0:05:57.76,Default,,0,0,0,,AND I HAVE A MILLION THINGS TO
+Dialogue: 0,0:05:57.85,0:05:58.65,Default,,0,0,0,,DO.
+Dialogue: 0,0:05:58.75,0:05:59.36,Default,,0,0,0,,DO WE?
+Dialogue: 0,0:05:59.45,0:06:00.41,Default,,0,0,0,,YES, WE DO.
+Dialogue: 0,0:06:00.50,0:06:03.09,Default,,0,0,0,,&gt;&gt; NO, WAIT, JAKE.
+Dialogue: 0,0:06:05.52,0:06:07.41,Default,,0,0,0,,&gt;&gt; WHO'S READY TO BE A DADDY?
+Dialogue: 0,0:06:07.50,0:06:08.30,Default,,0,0,0,,[CHIRP]
+Dialogue: 0,0:06:08.40,0:06:09.30,Default,,0,0,0,,&gt;&gt; DADDY. WHO'S MY DADDY?
+Dialogue: 0,0:06:09.39,0:06:11.28,Default,,0,0,0,,CAW!
+Dialogue: 0,0:06:11.37,0:06:14.41,Default,,0,0,0,,&gt;&gt; HEH HEH.
+Dialogue: 0,0:06:14.51,0:06:16.43,Default,,0,0,0,,SO LET ME GET THIS STRAIGHT.
+Dialogue: 0,0:06:16.52,0:06:18.22,Default,,0,0,0,,YOU THOUGHT YOUR EGG WOULDN'T
+Dialogue: 0,0:06:18.31,0:06:19.75,Default,,0,0,0,,HATCH?
+Dialogue: 0,0:06:19.84,0:06:21.95,Default,,0,0,0,,&gt;&gt; UH, YEAH.
+Dialogue: 0,0:06:22.05,0:06:23.81,Default,,0,0,0,,&gt;&gt; HA HA.
+Dialogue: 0,0:06:23.90,0:06:25.69,Default,,0,0,0,,HA HA HA.
+Dialogue: 0,0:06:25.79,0:06:27.80,Default,,0,0,0,,WELL, WHAT WOULD BE THE POINT
+Dialogue: 0,0:06:27.90,0:06:29.50,Default,,0,0,0,,OF THAT, MR. LYON?
+Dialogue: 0,0:06:29.60,0:06:30.85,Default,,0,0,0,,HOW WOULD CARRYING AROUND SOME
+Dialogue: 0,0:06:30.94,0:06:32.54,Default,,0,0,0,,RANDOM EGG TEACH YOU
+Dialogue: 0,0:06:32.63,0:06:34.10,Default,,0,0,0,,RESPONSIBILITY?
+Dialogue: 0,0:06:34.20,0:06:36.21,Default,,0,0,0,,HA HA HA HA...
+Dialogue: 0,0:06:44.91,0:06:45.58,Default,,0,0,0,,&gt;&gt; LOOK.
+Dialogue: 0,0:06:45.67,0:06:48.26,Default,,0,0,0,,SOMEBODY'S GOT A STINKY DIAPER.
+Dialogue: 0,0:06:48.36,0:06:51.21,Default,,0,0,0,,[CHIRP CHIRP]
+Dialogue: 0,0:06:51.30,0:06:52.26,Default,,0,0,0,,&gt;&gt; AFTER YOU'RE DONE CHANGING
+Dialogue: 0,0:06:52.36,0:06:53.45,Default,,0,0,0,,LITTLE APPLE, YOU CAN GIVE HER
+Dialogue: 0,0:06:53.54,0:06:54.47,Default,,0,0,0,,A SNACK.
+Dialogue: 0,0:06:54.56,0:06:55.17,Default,,0,0,0,,I TRIED FEEDING HER, BUT SHE'S
+Dialogue: 0,0:06:55.27,0:06:56.42,Default,,0,0,0,,NOT HUNGRY.
+Dialogue: 0,0:06:56.51,0:06:57.31,Default,,0,0,0,,SHE'S GOT SOCCER AT 3:00,
+Dialogue: 0,0:06:57.41,0:06:58.34,Default,,0,0,0,,PIANO AT 4:00,
+Dialogue: 0,0:06:58.43,0:06:59.33,Default,,0,0,0,,CHEERLEADING TRYOUTS AT 5:00.
+Dialogue: 0,0:06:59.42,0:07:00.86,Default,,0,0,0,,ANY QUESTIONS?
+Dialogue: 0,0:07:00.96,0:07:02.02,Default,,0,0,0,,&gt;&gt; WE NAMED HER APPLE?
+Dialogue: 0,0:07:02.11,0:07:03.13,Default,,0,0,0,,&gt;&gt; APPLE.
+Dialogue: 0,0:07:03.23,0:07:04.09,Default,,0,0,0,,[CHIRPS]
+Dialogue: 0,0:07:04.18,0:07:05.33,Default,,0,0,0,,&gt;&gt; WELL, I GUESS THAT'S KIND OF
+Dialogue: 0,0:07:05.43,0:07:06.33,Default,,0,0,0,,CUTE.
+Dialogue: 0,0:07:06.42,0:07:11.19,Default,,0,0,0,,&gt;&gt; WAAH!
+Dialogue: 0,0:07:11.28,0:07:13.68,Default,,0,0,0,,[GAGGING]
+Dialogue: 0,0:07:13.77,0:07:17.61,Default,,0,0,0,,[BARFING]
+Dialogue: 0,0:07:17.71,0:07:20.36,Default,,0,0,0,,TWEET.
+Dialogue: 0,0:07:20.46,0:07:21.36,Default,,0,0,0,,&gt;&gt; DOES SHE LOOK MORE LIKE ME
+Dialogue: 0,0:07:21.45,0:07:23.18,Default,,0,0,0,,OR YOU?
+Dialogue: 0,0:07:23.27,0:07:24.17,Default,,0,0,0,,&gt;&gt; WELL, SHE DOES HAVE
+Dialogue: 0,0:07:24.26,0:07:27.11,Default,,0,0,0,,YOUR EYES AND YOUR WINGS
+Dialogue: 0,0:07:27.20,0:07:29.37,Default,,0,0,0,,AND YOUR BEAK.
+Dialogue: 0,0:07:29.47,0:07:31.64,Default,,0,0,0,,&gt;&gt; AH, ISN'T HE A CUTIE-WOOTIE?
+Dialogue: 0,0:07:31.74,0:07:33.24,Default,,0,0,0,,YES, HE IS.
+Dialogue: 0,0:07:33.34,0:07:35.80,Default,,0,0,0,,YES, HE CERTAINLY IS.
+Dialogue: 0,0:07:35.90,0:07:38.30,Default,,0,0,0,,WHO'S MY LITTLE BIRDIE-WIRDIE?
+Dialogue: 0,0:07:38.39,0:07:39.35,Default,,0,0,0,,YOU ARE.
+Dialogue: 0,0:07:39.45,0:07:41.37,Default,,0,0,0,,YES, YOU ARE.
+Dialogue: 0,0:07:41.46,0:07:42.84,Default,,0,0,0,,&gt;&gt; AW!
+Dialogue: 0,0:07:42.93,0:07:44.27,Default,,0,0,0,,NOW THERE'S A FATHER WHO LOVES
+Dialogue: 0,0:07:44.37,0:07:45.68,Default,,0,0,0,,HIS CHILD.
+Dialogue: 0,0:07:45.77,0:07:47.40,Default,,0,0,0,,YOU KNOW, IT WOULDN'T KILL YOU
+Dialogue: 0,0:07:47.50,0:07:48.78,Default,,0,0,0,,TO SHOW YOUR APPLE A LITTLE
+Dialogue: 0,0:07:48.88,0:07:50.99,Default,,0,0,0,,AFFECTION FROM TIME TO TIME.
+Dialogue: 0,0:07:51.08,0:07:51.72,Default,,0,0,0,,&gt;&gt; CAW!
+Dialogue: 0,0:07:51.82,0:07:52.62,Default,,0,0,0,,COLD AND ALOOF!
+Dialogue: 0,0:07:52.71,0:07:53.35,Default,,0,0,0,,[CHIRP CHIRP]
+Dialogue: 0,0:07:53.45,0:07:54.35,Default,,0,0,0,,&gt;&gt; I AM NOT!
+Dialogue: 0,0:07:54.44,0:07:55.56,Default,,0,0,0,,AND HOW ARE YOU GUYS TAKING
+Dialogue: 0,0:07:55.65,0:07:57.22,Default,,0,0,0,,THIS SO WELL, ANYWAY?
+Dialogue: 0,0:07:57.32,0:07:59.14,Default,,0,0,0,,&gt;&gt; TAKING WHAT SO WELL?
+Dialogue: 0,0:07:59.23,0:08:00.25,Default,,0,0,0,,&gt;&gt; BEING STUCK WITH REAL-LIVE
+Dialogue: 0,0:08:00.35,0:08:02.08,Default,,0,0,0,,BABIES.
+Dialogue: 0,0:08:02.17,0:08:03.19,Default,,0,0,0,,&gt;&gt; PERHAPS THE FACT THAT WE ARE
+Dialogue: 0,0:08:03.29,0:08:04.57,Default,,0,0,0,,ANIMALS GIVES US THE INNATE
+Dialogue: 0,0:08:04.67,0:08:05.98,Default,,0,0,0,,NURTURING SKILLS NEEDED TO
+Dialogue: 0,0:08:06.07,0:08:07.09,Default,,0,0,0,,RAISE OUR YOUNG.
+Dialogue: 0,0:08:07.19,0:08:07.89,Default,,0,0,0,,[CHIRP CHIRP]
+Dialogue: 0,0:08:07.99,0:08:08.85,Default,,0,0,0,,&gt;&gt; LOUSY FATHER.
+Dialogue: 0,0:08:08.95,0:08:10.20,Default,,0,0,0,,LOUSY FATHER.
+Dialogue: 0,0:08:10.29,0:08:11.63,Default,,0,0,0,,&gt;&gt; I AM NOT!
+Dialogue: 0,0:08:11.73,0:08:12.82,Default,,0,0,0,,I'M JUST NOT READY FOR THIS
+Dialogue: 0,0:08:12.92,0:08:14.87,Default,,0,0,0,,KIND OF RESPONSIBILITY.
+Dialogue: 0,0:08:14.96,0:08:15.76,Default,,0,0,0,,&gt;&gt; OH!
+Dialogue: 0,0:08:15.86,0:08:17.43,Default,,0,0,0,,YOU SHOULDN'T TALK THAT WAY,
+Dialogue: 0,0:08:17.52,0:08:20.43,Default,,0,0,0,,NOT IN FRONT OF THE B-A-B-Y.
+Dialogue: 0,0:08:20.52,0:08:21.06,Default,,0,0,0,,&gt;&gt; YEAH!
+Dialogue: 0,0:08:21.16,0:08:22.25,Default,,0,0,0,,NOT IN FRONT OF THE BABY.
+Dialogue: 0,0:08:22.35,0:08:24.22,Default,,0,0,0,,[CHIRP CHIRP]
+Dialogue: 0,0:08:27.24,0:08:29.67,Default,,0,0,0,,&gt;&gt; WHO LIKES HER JUICY?
+Dialogue: 0,0:08:29.76,0:08:31.23,Default,,0,0,0,,&gt;&gt; SO HOW IS EVERYBODY DOING
+Dialogue: 0,0:08:31.33,0:08:32.86,Default,,0,0,0,,WITH THE ASSIGNMENT?
+Dialogue: 0,0:08:32.96,0:08:34.43,Default,,0,0,0,,&gt;&gt; WELL, I'M DOING GREAT.
+Dialogue: 0,0:08:34.53,0:08:35.65,Default,,0,0,0,,BUT APPLE AND I HAVE SOME
+Dialogue: 0,0:08:35.74,0:08:37.37,Default,,0,0,0,,RESERVATIONS ABOUT A CERTAIN
+Dialogue: 0,0:08:37.47,0:08:38.85,Default,,0,0,0,,SOMEONE WHO ISN'T PULLING
+Dialogue: 0,0:08:38.94,0:08:40.12,Default,,0,0,0,,THEIR WEIGHT.
+Dialogue: 0,0:08:40.22,0:08:41.12,Default,,0,0,0,,&gt;&gt; WELL, I KNOW A CERTAIN
+Dialogue: 0,0:08:41.21,0:08:44.28,Default,,0,0,0,,SOMEONE WHO IS DRIVING ME MAD!
+Dialogue: 0,0:08:44.37,0:08:45.71,Default,,0,0,0,,&gt;&gt; OH, YEAH?
+Dialogue: 0,0:08:45.81,0:08:47.38,Default,,0,0,0,,WELL, I KNOW A CERTAIN SOMEONE
+Dialogue: 0,0:08:47.47,0:08:49.10,Default,,0,0,0,,WHO DOESN'T ACKNOWLEDGE MY
+Dialogue: 0,0:08:49.20,0:08:50.70,Default,,0,0,0,,FEELINGS AFTER A LONG DAY OF
+Dialogue: 0,0:08:50.80,0:08:53.87,Default,,0,0,0,,TAKING CARE OF OUR CHILD.
+Dialogue: 0,0:08:53.96,0:08:56.23,Default,,0,0,0,,AND IN CASE I WASN'T CLEAR,
+Dialogue: 0,0:08:56.33,0:08:58.98,Default,,0,0,0,,I'M TALKING ABOUT Y-O-U.
+Dialogue: 0,0:08:59.08,0:08:59.69,Default,,0,0,0,,[CHIRP CHIRP]
+Dialogue: 0,0:08:59.78,0:09:01.06,Default,,0,0,0,,&gt;&gt; TALKING ABOUT YOU.
+Dialogue: 0,0:09:01.16,0:09:02.31,Default,,0,0,0,,&gt;&gt; THAT'S IT!
+Dialogue: 0,0:09:02.40,0:09:03.55,Default,,0,0,0,,MR. HORNBILL, I DON'T THINK
+Dialogue: 0,0:09:03.65,0:09:05.41,Default,,0,0,0,,I CAN DO THIS ANYMORE.
+Dialogue: 0,0:09:05.50,0:09:06.33,Default,,0,0,0,,THIS RESPONSIBILITY IS
+Dialogue: 0,0:09:06.43,0:09:08.06,Default,,0,0,0,,TOO MUCH FOR ME.
+Dialogue: 0,0:09:08.16,0:09:09.63,Default,,0,0,0,,I'M JUST A KID.
+Dialogue: 0,0:09:09.72,0:09:11.26,Default,,0,0,0,,&gt;&gt; SIMMER DOWN, SON.
+Dialogue: 0,0:09:11.35,0:09:12.60,Default,,0,0,0,,YOU'LL BE GIVING THESE BIRDS
+Dialogue: 0,0:09:12.70,0:09:14.94,Default,,0,0,0,,BACK AT THE END OF CLASS TODAY.
+Dialogue: 0,0:09:15.03,0:09:16.02,Default,,0,0,0,,&gt;&gt; WHAT?!
+Dialogue: 0,0:09:16.12,0:09:18.81,Default,,0,0,0,,BUT, I--I MEAN, THE WAY
+Dialogue: 0,0:09:18.90,0:09:20.40,Default,,0,0,0,,EVERYONE TALKED--
+Dialogue: 0,0:09:20.50,0:09:23.06,Default,,0,0,0,,&gt;&gt; HA HA HA HA HA!
+Dialogue: 0,0:09:23.15,0:09:24.14,Default,,0,0,0,,YOU MEAN, YOU THOUGHT YOU'D BE
+Dialogue: 0,0:09:24.24,0:09:26.25,Default,,0,0,0,,KEEPING THE BIRDS?
+Dialogue: 0,0:09:26.35,0:09:29.80,Default,,0,0,0,,HA HA!
+Dialogue: 0,0:09:29.90,0:09:31.47,Default,,0,0,0,,THEY WERE JUST GETTING INTO THE
+Dialogue: 0,0:09:31.56,0:09:33.45,Default,,0,0,0,,ASSIGNMENT, MR. LYON,
+Dialogue: 0,0:09:33.54,0:09:34.85,Default,,0,0,0,,WHICH FROM THE LOOKS OF IT
+Dialogue: 0,0:09:34.95,0:09:37.41,Default,,0,0,0,,YOU WERE UNABLE TO DO.
+Dialogue: 0,0:09:37.50,0:09:39.58,Default,,0,0,0,,&gt;&gt; SO, WHAT WILL HAPPEN TO THEM?
+Dialogue: 0,0:09:39.68,0:09:40.80,Default,,0,0,0,,&gt;&gt; THEY'LL BE TAKEN TO THE ZOO
+Dialogue: 0,0:09:40.89,0:09:42.01,Default,,0,0,0,,WHERE THEY'LL BE RAISED AND
+Dialogue: 0,0:09:42.11,0:09:43.84,Default,,0,0,0,,CARED FOR PROPERLY.
+Dialogue: 0,0:09:43.93,0:09:45.27,Default,,0,0,0,,THIS ASSIGNMENT WAS JUST A WAY
+Dialogue: 0,0:09:45.37,0:09:46.62,Default,,0,0,0,,FOR THE SCHOOL TO MAKE A LITTLE
+Dialogue: 0,0:09:46.71,0:09:47.64,Default,,0,0,0,,EXTRA MONEY OFF OF CHEAP
+Dialogue: 0,0:09:47.73,0:09:49.74,Default,,0,0,0,,STUDENT LABOR.
+Dialogue: 0,0:09:49.84,0:09:52.14,Default,,0,0,0,,&gt;&gt; THANK YOU.
+Dialogue: 0,0:09:52.24,0:09:53.07,Default,,0,0,0,,&gt;&gt; GOING TO THE ZOO.
+Dialogue: 0,0:09:53.17,0:09:54.26,Default,,0,0,0,,GOING TO THE ZOO.
+Dialogue: 0,0:09:54.35,0:09:55.09,Default,,0,0,0,,[CHIRP CHIRP]
+Dialogue: 0,0:09:55.18,0:09:56.20,Default,,0,0,0,,SEE YA, SUCKER.
+Dialogue: 0,0:09:56.30,0:09:59.40,Default,,0,0,0,,CAW!
+Dialogue: 0,0:09:59.50,0:10:00.40,Default,,0,0,0,,&gt;&gt; AND THAT'S WHEN MY LITTLE
+Dialogue: 0,0:10:00.49,0:10:03.18,Default,,0,0,0,,APPLE FIRST ATE SOLID FOOD.
+Dialogue: 0,0:10:03.27,0:10:04.29,Default,,0,0,0,,AW!
+Dialogue: 0,0:10:04.39,0:10:05.48,Default,,0,0,0,,AND THIS IS WHEN SHE FIRST
+Dialogue: 0,0:10:05.57,0:10:07.52,Default,,0,0,0,,PUKED ON ADAM.
+Dialogue: 0,0:10:07.62,0:10:09.19,Default,,0,0,0,,&gt;&gt; AW!
+Dialogue: 0,0:10:09.28,0:10:10.40,Default,,0,0,0,,&gt;&gt; HEY, GUYS, WHAT ARE YOU UP
+Dialogue: 0,0:10:10.49,0:10:11.58,Default,,0,0,0,,TO?
+Dialogue: 0,0:10:11.68,0:10:13.02,Default,,0,0,0,,&gt;&gt; OH, US EMPTY-NESTERS WERE
+Dialogue: 0,0:10:13.12,0:10:15.23,Default,,0,0,0,,JUST REMINISCING ABOUT OUR KIDS.
+Dialogue: 0,0:10:15.32,0:10:17.21,Default,,0,0,0,,&gt;&gt; BUT THE ASSIGNMENT'S OVER.
+Dialogue: 0,0:10:17.30,0:10:18.84,Default,,0,0,0,,AND, JAKE, WHY ARE YOU STILL
+Dialogue: 0,0:10:18.93,0:10:20.21,Default,,0,0,0,,WEARING THAT APRON?
+Dialogue: 0,0:10:20.31,0:10:21.62,Default,,0,0,0,,&gt;&gt; BECAUSE THE ASSIGNMENT WILL
+Dialogue: 0,0:10:21.72,0:10:25.52,Default,,0,0,0,,NEVER BE OVER IN MY HEART.
+Dialogue: 0,0:10:25.62,0:10:27.28,Default,,0,0,0,,BESIDES, IT'S RATHER SLIMMING.
+Dialogue: 0,0:10:27.37,0:10:28.49,Default,,0,0,0,,&gt;&gt; WELL, ANYWAY,
+Dialogue: 0,0:10:28.59,0:10:29.97,Default,,0,0,0,,I'M OFF TO THE ZOO.
+Dialogue: 0,0:10:30.06,0:10:31.05,Default,,0,0,0,,I GUESS I GREW FOND OF THAT
+Dialogue: 0,0:10:31.15,0:10:32.30,Default,,0,0,0,,LITTLE GIRL.
+Dialogue: 0,0:10:32.39,0:10:33.00,Default,,0,0,0,,&gt;&gt; OH, YEAH.
+Dialogue: 0,0:10:33.10,0:10:33.84,Default,,0,0,0,,THAT REMINDS ME.
+Dialogue: 0,0:10:33.99,0:10:34.57,Default,,0,0,0,,YOU BETTER TAKE THIS PARROT
+Dialogue: 0,0:10:34.66,0:10:36.23,Default,,0,0,0,,WITH YOU.
+Dialogue: 0,0:10:36.32,0:10:38.30,Default,,0,0,0,,&gt;&gt; BUT, JAKE, THIS IS APPLE!
+Dialogue: 0,0:10:38.40,0:10:39.01,Default,,0,0,0,,YOU WERE SUPPOSED TO GIVE HER
+Dialogue: 0,0:10:39.11,0:10:40.77,Default,,0,0,0,,BACK AT THE END OF CLASS.
+Dialogue: 0,0:10:40.86,0:10:43.07,Default,,0,0,0,,&gt;&gt; ADAM, ADAM, ADAM.
+Dialogue: 0,0:10:43.17,0:10:44.03,Default,,0,0,0,,I DON'T KNOW IF YOU KNOW THIS
+Dialogue: 0,0:10:44.12,0:10:45.78,Default,,0,0,0,,OR NOT, BUT I'M NOT WHAT YOU'D
+Dialogue: 0,0:10:45.88,0:10:47.51,Default,,0,0,0,,CALL "RESPONSIBLE" OR
+Dialogue: 0,0:10:47.61,0:10:50.07,Default,,0,0,0,,"ACCOUNTABLE" OR "DEPENDABLE"
+Dialogue: 0,0:10:50.17,0:10:51.93,Default,,0,0,0,,OR "RELIABLE."
+Dialogue: 0,0:10:52.02,0:10:53.14,Default,,0,0,0,,&gt;&gt; CAW!
+Dialogue: 0,0:10:53.23,0:10:56.81,Default,,0,0,0,,[APPLE THROWS UP]
+Dialogue: 0,0:10:56.91,0:10:58.78,Default,,0,0,0,,[CHIRP CHIRP]
+Dialogue: 0,0:11:25.33,0:11:26.62,Default,,0,0,0,,&gt;&gt; I WIN!
